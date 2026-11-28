@@ -5,6 +5,7 @@ I write code for entertainment, robotics, and automation applications. The quali
 ---
 
 ``info.md``
+
 - 🔭 I’m currently working on an MCP server implementation for [NUbots](https://github.com/NUbots)
 - 🌱 I’m currently learning German!
 - 💬 Ask me about my travels (most recently to South Korea)
@@ -12,6 +13,7 @@ I write code for entertainment, robotics, and automation applications. The quali
 - 📫 How to reach me: [my email](mailto://miles@punchav.com)
 - 😄 Pronouns: He/Him
 - ⚡ I'm a Member of NUbots! Find out more [here](https://github.com/NUBots/NUBots)
+
 ---
 
 ``favourite_poem.md``
@@ -31,8 +33,9 @@ You don’t ever let go of the thread._
 
 ---
 
-``favourite_album.md``
+``favourite_albums.md``
 
+<img src="https://upload.wikimedia.org/wikipedia/en/9/9b/Tame_Impala_-_Currents.png" alt-text="what i'm listening to"></img>
 <img src="https://upload.wikimedia.org/wikipedia/en/1/10/Miles_Davis_-_Kind_of_Blue_album_cover.jpg" alt-text="what i'm listening to"></img>
 
 ---
@@ -41,12 +44,5 @@ You don’t ever let go of the thread._
 
 [professional AV website](https://punchav.com) \
 [professional engineering portfolio](https://miles-p.github.io)
-
----
-
-``favourite_albums.md``
-
-<img src="https://upload.wikimedia.org/wikipedia/en/9/9b/Tame_Impala_-_Currents.png" alt-text="what i'm listening to"></img>
-<img src="https://upload.wikimedia.org/wikipedia/en/1/10/Miles_Davis_-_Kind_of_Blue_album_cover.jpg" alt-text="what i'm listening to"></img>
 
 _this is the way my GitHub profile ends, not with a bang; but with a whimper._
