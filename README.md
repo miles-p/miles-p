@@ -38,6 +38,8 @@ You don’t ever let go of the thread._
 
 ---
 
-``favourite_album.md``
+``favourite_albums.md``
 
+<img src="https://upload.wikimedia.org/wikipedia/en/9/9b/Tame_Impala_-_Currents.png" alt-text="what i'm listening to"></img>
 <img src="https://upload.wikimedia.org/wikipedia/en/1/10/Miles_Davis_-_Kind_of_Blue_album_cover.jpg" alt-text="what i'm listening to"></img>
+<img style="" src="https://meditations.jp/cdn/shop/files/a2580199592_10_2bc2d78e-e7c6-4206-b1fd-d491a4e2ec5e_800x.jpg?v=1716369244" alt-text="what i'm listening to"></img>
